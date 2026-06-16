@@ -1,0 +1,73 @@
+{
+  "name": "passive-income-skill",
+  "version": "1.0.0",
+  "description": "Comprehensive AI skill for discovering, evaluating, and executing 50 proven passive income ideas. Personalized matching, multi-dimensional scoring, 90-day execution playbooks, and progress tracking.",
+  "main": "SKILL.md",
+  "scripts": {
+    "generate-shortlist": "python3 scripts/idea_generator.py --interactive",
+    "evaluate-idea": "python3 scripts/idea_evaluator.py --idea",
+    "build-roadmap": "python3 scripts/roadmap_builder.py --idea",
+    "project-revenue": "python3 scripts/revenue_calculator.py",
+    "track-progress": "python3 scripts/progress_tracker.py --report",
+    "regenerate-catalog": "python3 scripts/generate_catalog_doc.py",
+    "list-ideas": "python3 scripts/idea_evaluator.py --list"
+  },
+  "keywords": [
+    "passive-income",
+    "wealth-building",
+    "side-hustle",
+    "digital-products",
+    "recurring-revenue",
+    "entrepreneurship",
+    "ai-skill",
+    "skill",
+    "claude",
+    "glm",
+    "personal-finance",
+    "financial-independence",
+    "fire",
+    "side-project",
+    "indie-hackers"
+  ],
+  "author": "Roman | Ryzenadvanced <roman@ryzenadvanced.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roman-ryzenadvanced/passive-income-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/roman-ryzenadvanced/passive-income-skill/issues"
+  },
+  "homepage": "https://github.com/roman-ryzenadvanced/passive-income-skill#readme",
+  "engines": {
+    "python": ">=3.8"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "skill": {
+    "name": "passive-income-skill",
+    "version": "1.0.0",
+    "type": "productivity",
+    "triggers": [
+      "passive income",
+      "recurring revenue",
+      "side hustle",
+      "make money while i sleep",
+      "build assets",
+      "stop trading time for money",
+      "digital products",
+      "online course",
+      "membership site",
+      "newsletter business",
+      "ai wrapper",
+      "dividend investing",
+      "affiliate marketing",
+      "micro saas",
+      "notion templates",
+      "amazon kdp",
+      "print on demand",
+      "dropshipping",
+      "faceless youtube"
+    ]
+  }
+}
